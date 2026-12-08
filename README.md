@@ -1,4 +1,4 @@
-#Artificial Intelligence & Technical Portfolio
+Artificial Intelligence & Technical Portfolio
 **Author:** Daniel Jo  
 **Live Hospital Registration App:** [Dan Jo Hospital Portal](https://djo98769.github.io/mis3371/homework4/homework4.html)
 
